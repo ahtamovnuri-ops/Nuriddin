@@ -1,0 +1,14 @@
+{
+  "name": "Nexus AI Crypto Dashboard",
+  "short_name": "Nexus AI",
+  "description": "Crypto market, volume and news dashboard",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": [
+    {"src": "/app/static/nexus-icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/app/static/nexus-icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/app/static/nexus-icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
